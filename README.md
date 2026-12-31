@@ -4,6 +4,12 @@ Which labeled category best fits a leaf image? Five convolution and pooling bloc
 
 [Open the notebook](experiment.ipynb) · [Get the dataset on Kaggle](https://www.kaggle.com/datasets/arjuntejaswi/plant-village)
 
+## Current evaluation · December 31, 2026
+
+The original 15-class checkpoint is available and its inference path has been checked. A new held-out accuracy benchmark has not been completed: the verified labeled corpus and original split were unavailable in this evaluation workspace. **The 93.80% figure remains a historical notebook result from an unseeded split.**
+
+A labeled 15-class PlantVillage test split with documented provenance, or an independent test source, is needed. Unlabeled examples and generated fixtures establish execution only. Full original training remains incomplete.
+
 ## Experiment record
 
 The original notebook reported 93.80% test accuracy with 15 classes and an unseeded image split. The corrected training pipeline needs a fresh benchmark.
@@ -59,7 +65,7 @@ The notebook writes to `artifacts/plantvillage-leaf-classifier/`. Change `OUT` b
 
 Photos of the same leaf or similar backgrounds can cross an image-level split. A stronger evaluation would group related images and reserve field photographs. This experiment cannot diagnose crop health in the field.
 
-The repository contains code and documentation. Dataset files and trained weights stay local.
+The repository contains code and documentation. Dataset files and trained weights are not distributed in this repository.
 
 ## Offline test
 
